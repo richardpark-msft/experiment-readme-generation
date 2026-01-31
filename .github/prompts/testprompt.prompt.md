@@ -1,5 +1,5 @@
 ---
-agent: readme-agent
+agent: readme
 ---
 
 Create a readme for Service Bus, using these parameters:
